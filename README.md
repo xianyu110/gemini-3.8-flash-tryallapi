@@ -2,6 +2,8 @@
 
 > **Gemini 3.8 Flash**（模型 ID：`gemini-3.8-flash`）是 Google 对话模型。本文记录如何通过聚合站 **[TryAllAPI](https://tryallapi.com/)**，从模型广场 / 价格页选型、读官方价与分组倍率，到 `POST /v1/chat/completions`（以及文档站写明的 Gemini 原生 `generateContent` 路由）的完整 **对话 API** 接入流程。价格与分组倍率取数日 **2026-10-20（北京）**，**以页面实时为准**；示例仅为请求形态说明，未跑通真实长任务计费。
 
+> 📊 **实测汇总**：本文模型 `gemini-3.8-flash` 的实时价格、分组倍率与模型广场实操截图核验见 [tryallapi-hub 专页](https://xianyu110.github.io/tryallapi-hub/models/gemini-3.8-flash.html)；全部 278 个在架模型目录见 [全模型实测汇总](https://xianyu110.github.io/tryallapi-hub/)。
+
 **Keywords:** Gemini 3.8 Flash · gemini-3.8-flash · TryAllAPI · OpenAI 兼容 · `/v1/chat/completions` · generateContent
 
 ---
@@ -219,6 +221,7 @@ Gemini 原生（文档站写明）：`https://tryallapi.com/v1beta/models/gemini
 | --- | --- |
 | TryAllAPI 首页 | [https://tryallapi.com/](https://tryallapi.com/) |
 | 注册试用（aff） | [https://tryallapi.com/register?aff=5A6A](https://tryallapi.com/register?aff=5A6A) |
+| 实测汇总（本文模型） | [tryallapi-hub · gemini-3.8-flash](https://xianyu110.github.io/tryallapi-hub/models/gemini-3.8-flash.html) |
 | 文档站专页 | [gemini-3.8-flash-api](https://docs.tryallapi.com/gemini-3.8-flash-api/) |
 | 价格页 | [tryallapi.com/pricing](https://tryallapi.com/pricing) |
 
